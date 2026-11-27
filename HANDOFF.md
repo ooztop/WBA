@@ -9,6 +9,14 @@ Son güncelleme: 19 Kasım 2026
 - Mobil: React Native (Expo). Web paneli ayrıca prototip olarak var. Tanıtım sitesi sonra yapılacak.
 - Backend'i **Emre** yazıyor: `EmreTuygan/WBA` reposu, `backend/` (Express + Prisma).
 
+## Tanıtım sitesi (27 Kasım 2026)
+- Wellness'ta yeni sayfa: **"Pro App - Tanıtım Sitesi"** (`project/Tanıtım Sitesi.html`, düz HTML, sürüm 109).
+  Repodaki kopyası `prototip/tanitim/tanitim-sitesi.html`; testleri `node prototip/tanitim/test.js home|login|mobile`.
+- Tek sayfada iki görünüm: ana sayfa (Kimin için, Ne yapar, Planlar, SSS) ve giriş (`#giris`). Giriş doluysa Web Paneli (Ortak Tasarım 2) açılır.
+- Spec: `docs/superpowers/specs/2026-11-27-tanitim-sitesi-design.md`, plan: `docs/superpowers/plans/2026-11-27-tanitim-sitesi.md`.
+- Açık: plan isimleri ve fiyatlar taslak (Başlangıç ₺0 / Pro ₺349, yıllık ₺290 / Stüdyo yakında); ayrı bir "Hesap oluştur" ekranı yok,
+  plan butonları şimdilik girişe gider.
+
 ## Dallar
 - **`main`: bütün güncel iş burada. Bundan sonra burada çalış.**
   Kullanıcıdan GitHub'da `main`'i varsayılan dal yapması istendi (17 Kasım).
