@@ -7,7 +7,7 @@ Pro App'i serbest çalışan uzmanlara (psikolog, PT, diyetisyen, eğitmen) tan�
 Ziyaretçi üç şey yapabilmeli: ürünün ne olduğunu anlamak, abonelik planlarını görmek, hesabına giriş yapmak.
 
 ## Kapsam
-- Wellness artifact'ine iki yeni sayfa (`.dc.html`, mevcut sayfalarla aynı biçim):
+- Wellness artifact'ine tek düz HTML sayfa (`Tanıtım Sitesi.html`, `kind: plain`), içinde iki görünüm:
   - **Tanıtım · Ana sayfa:** tek sayfa, kaydırmalı.
   - **Tanıtım · Giriş:** giriş ekranı.
 - Kapsam dışı: gerçek kayıt/ödeme akışı, blog, danışan tarafı, Kurum/Mekân.
@@ -43,4 +43,4 @@ Boş alanla basınca alan altında kısa hata ("E-posta adresini yaz."). Telefon
 
 ## Doğrulama
 Yerelde Playwright ile 1440px ve 390px ekran görüntüsü; menü bağlantıları, plan seçimi, SSS, giriş hatası ve geçiş tıklanarak denenir.
-Sonra Wellness'a yayın (compat.json'a iki sayfa eklenir, diğer girdiler olduğu gibi kalır).
+Sonra Wellness'a yayın (compat.json'a bir sayfa eklenir, diğer girdiler olduğu gibi kalır).
