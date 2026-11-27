@@ -30,7 +30,7 @@ Açık/koyu tema token'ları `:root` üzerinde.
    - **Pro** (öne çıkan, koyu kart) — ₺349/ay (yıllık ₺290/ay). Sınırsız kişi, paket ve üyelik, ödeme takibi, makbuz, doküman. Buton: Pro'yu dene (14 gün ücretsiz).
    - **Stüdyo** — "Yakında" etiketi, birden çok uzman. Buton yok, "Haber ver" bağlantısı.
 6. **SSS:** 5 soru, açılır-kapanır (Ücretsiz plan ne kadar sürer? Verilerim nerede? Danışanlarım uygulama indirmeli mi? İstediğim zaman iptal edebilir miyim? Telefon ve web aynı hesap mı?).
-7. **Kapanış bandı** (koyu): "Bugün başla, ilk ayın bizden." + buton. **Altbilgi:** Kullanım koşulları · Gizlilik · Destek · © 2026.
+7. **Kapanış bandı** (koyu): "Bugün başla. Pro 14 gün ücretsiz." + buton. **Altbilgi:** Kullanım koşulları · Gizlilik · Destek · © 2026.
 
 ## Giriş sayfası
 İki sütun (masaüstü): solda koyu tanıtım şeridi (logo, tek cümle, küçük takvim parçası); sağda kart:
